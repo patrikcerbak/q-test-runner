@@ -61,7 +61,7 @@ public class Options {
                 case "-bi":
                 case "--builderimage":
                     argValue = getNextArg(arguments, i++);
-                    checkFormat(argValue, "[a-z0-9-./]+");
+                    checkFormat(argValue, "[a-z0-9./-]+");
                     builderImage = argValue;
                     break;
 
