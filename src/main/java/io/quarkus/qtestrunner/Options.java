@@ -69,7 +69,7 @@ public class Options {
                 case "-it":
                 case "--imagetag":
                     argValue = getNextArg(arguments, i++);
-                    checkFormat(argValue, "[a-zA-Z0-9.-_]+");
+                    checkFormat(argValue, "[a-zA-Z0-9._-]+");
                     imageTag = argValue;
                     break;
 
