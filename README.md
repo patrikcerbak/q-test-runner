@@ -68,7 +68,7 @@ This generates `target/qtestrunner-X.Y.Z.jar` inside the `target` directory.
 You provide the needed parameters as command-line arguments:
 
 ```bash
-java -jar target/qtestrunner-*jar \
+java -jar target/qtestrunner-*.jar \
   -qv <Quarkus version> \
   -qr <url for the Quarkus repository> \
   -bi <builder image URL without tag>\
