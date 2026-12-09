@@ -3,7 +3,8 @@ package io.quarkus.qtestrunner;
 public class Options {
     private static final String className = Options.class.getSimpleName();
     public static final int RUNNER_ERROR_CODE = 5;
-    public static final int ANALYZER_ERROR_CODE = 6;
+    public static final int FINDER_ERROR_CODE = 6;
+    public static final int ANALYZER_ERROR_CODE = 7;
     public static final Logger LOGGER = new Logger("qtestrunner.log");
     public static String Q_VERSION;
     public static String Q_REPO;

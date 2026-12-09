@@ -40,8 +40,4 @@ public final class Commands {
             "-Dquarkus.native.builder-image=\"" + Options.BUILDER_IMAGE + ":" + Options.IMAGE_TAG + "\" " +
             "-Dmaven.test.failure.ignore=true -Dno-format " +
             "-Dtest-containers -Dstart-containers -Ddocker -pl ";
-
-    public static final List<String> AFTER_TEST_COMMANDS = Arrays.asList(
-        "find quarkus/integration-tests/*/target/*-reports/ -type f -name '*.xml' > report-list.txt"
-    );
 }
