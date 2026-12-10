@@ -23,10 +23,10 @@ class Main {
         Runner tr = new Runner(testCommands, "quarkus", true);
         tr.run();
 
-        Runner atr = new Runner(Commands.AFTER_TEST_COMMANDS);
-        atr.run();
+        ReportFinder rf = new ReportFinder(Path.of("quarkus", "integration-tests"));
+        List<String> reports = rf.findReports();
 
-        FailureAnalyzer fa = new FailureAnalyzer(Path.of("report-list.txt"));
+        FailureAnalyzer fa = new FailureAnalyzer(reports);
         fa.run();
     }
 }
